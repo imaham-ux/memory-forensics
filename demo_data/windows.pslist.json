@@ -1,0 +1,145 @@
+[
+  {
+    "PID": 4,
+    "PPID": 0,
+    "ImageFileName": "System",
+    "Threads": 5,
+    "Handles": 100,
+    "SessionId": 1,
+    "Wow64": false,
+    "CreateTime": "2026-01-10T08:00:00+00:00",
+    "ExitTime": null
+  },
+  {
+    "PID": 256,
+    "PPID": 4,
+    "ImageFileName": "smss.exe",
+    "Threads": 5,
+    "Handles": 100,
+    "SessionId": 1,
+    "Wow64": false,
+    "CreateTime": "2026-01-10T08:00:02+00:00",
+    "ExitTime": null
+  },
+  {
+    "PID": 380,
+    "PPID": 372,
+    "ImageFileName": "csrss.exe",
+    "Threads": 5,
+    "Handles": 100,
+    "SessionId": 1,
+    "Wow64": false,
+    "CreateTime": "2026-01-10T08:00:05+00:00",
+    "ExitTime": null
+  },
+  {
+    "PID": 420,
+    "PPID": 372,
+    "ImageFileName": "wininit.exe",
+    "Threads": 5,
+    "Handles": 100,
+    "SessionId": 1,
+    "Wow64": false,
+    "CreateTime": "2026-01-10T08:00:06+00:00",
+    "ExitTime": null
+  },
+  {
+    "PID": 480,
+    "PPID": 420,
+    "ImageFileName": "services.exe",
+    "Threads": 5,
+    "Handles": 100,
+    "SessionId": 1,
+    "Wow64": false,
+    "CreateTime": "2026-01-10T08:00:07+00:00",
+    "ExitTime": null
+  },
+  {
+    "PID": 488,
+    "PPID": 420,
+    "ImageFileName": "lsass.exe",
+    "Threads": 5,
+    "Handles": 100,
+    "SessionId": 1,
+    "Wow64": false,
+    "CreateTime": "2026-01-10T08:00:07+00:00",
+    "ExitTime": null
+  },
+  {
+    "PID": 600,
+    "PPID": 480,
+    "ImageFileName": "svchost.exe",
+    "Threads": 5,
+    "Handles": 100,
+    "SessionId": 1,
+    "Wow64": false,
+    "CreateTime": "2026-01-10T08:00:09+00:00",
+    "ExitTime": null
+  },
+  {
+    "PID": 1200,
+    "PPID": 1180,
+    "ImageFileName": "explorer.exe",
+    "Threads": 5,
+    "Handles": 100,
+    "SessionId": 1,
+    "Wow64": false,
+    "CreateTime": "2026-01-10T08:01:10+00:00",
+    "ExitTime": null
+  },
+  {
+    "PID": 2100,
+    "PPID": 1200,
+    "ImageFileName": "cmd.exe",
+    "Threads": 5,
+    "Handles": 100,
+    "SessionId": 1,
+    "Wow64": false,
+    "CreateTime": "2026-01-10T09:15:00+00:00",
+    "ExitTime": null
+  },
+  {
+    "PID": 2240,
+    "PPID": 2100,
+    "ImageFileName": "svch0st.exe",
+    "Threads": 5,
+    "Handles": 100,
+    "SessionId": 1,
+    "Wow64": false,
+    "CreateTime": "2026-01-10T09:15:30+00:00",
+    "ExitTime": null
+  },
+  {
+    "PID": 2300,
+    "PPID": 1200,
+    "ImageFileName": "notepad.exe",
+    "Threads": 5,
+    "Handles": 100,
+    "SessionId": 1,
+    "Wow64": false,
+    "CreateTime": "2026-01-10T09:20:00+00:00",
+    "ExitTime": null
+  },
+  {
+    "PID": 3000,
+    "PPID": 1200,
+    "ImageFileName": "chrome.exe",
+    "Threads": 5,
+    "Handles": 100,
+    "SessionId": 1,
+    "Wow64": false,
+    "CreateTime": "2026-01-10T09:30:00+00:00",
+    "ExitTime": null
+  },
+  {
+    "PID": 3300,
+    "PPID": 2240,
+    "ImageFileName": "lsass.exe",
+    "Threads": 5,
+    "Handles": 100,
+    "SessionId": 1,
+    "Wow64": false,
+    "CreateTime": "2026-01-10T09:16:10+00:00",
+    "ExitTime": null
+  }
+]

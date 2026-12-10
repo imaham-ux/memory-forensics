@@ -1,0 +1,16 @@
+[
+  {
+    "PID": 2240,
+    "Process": "svch0st.exe",
+    "Start VPN": 4194304,
+    "End VPN": 4198399,
+    "Protection": "PAGE_EXECUTE_READWRITE"
+  },
+  {
+    "PID": 3000,
+    "Process": "chrome.exe",
+    "Start VPN": 8388608,
+    "End VPN": 8392703,
+    "Protection": "PAGE_EXECUTE_READWRITE"
+  }
+]

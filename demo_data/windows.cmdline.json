@@ -1,0 +1,17 @@
+[
+  {
+    "PID": 2100,
+    "Process": "cmd.exe",
+    "Args": "C:\\Windows\\system32\\cmd.exe"
+  },
+  {
+    "PID": 2240,
+    "Process": "svch0st.exe",
+    "Args": "C:\\Users\\Public\\svch0st.exe -connect"
+  },
+  {
+    "PID": 2300,
+    "Process": "notepad.exe",
+    "Args": "notepad.exe notes.txt"
+  }
+]

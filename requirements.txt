@@ -1,0 +1,5 @@
+volatility3
+streamlit>=1.50
+pandas
+matplotlib
+plotly

@@ -1,0 +1,3 @@
+Evidence_ID,Description,Source_System,Handled_By,Action,Date_Time,Tool_Used,File_Name,File_Size_Bytes,SHA256_Hash,Storage_Location,Notes
+EV-002,Authorized memory forensics training sample,MemLabs Lab 1 public CTF sample,Maham Imran,Hash calculated and evidence recorded,2026-11-03 19:58:07,Python SHA-256,MemoryDump_Lab1.raw,1073676288,88e708413898c98351d1a5a221799fc34460dfecb20e482ca5247b0b113b8cf2,evidence,
+EV-002,,,Maham Imran,Hash verification,2026-11-03 20:00:56,scripts/custody.py,MemoryDump_Lab1.raw,1073676288,88e708413898c98351d1a5a221799fc34460dfecb20e482ca5247b0b113b8cf2,evidence,MATCH - integrity intact

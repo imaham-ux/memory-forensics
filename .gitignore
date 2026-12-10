@@ -1,0 +1,9 @@
+venv/
+__pycache__/
+evidence/*.raw
+evidence/*.mem
+evidence/*.vmem
+evidence/*.dmp
+output/raw/*.json
+output/meta.json
+output/report.md
